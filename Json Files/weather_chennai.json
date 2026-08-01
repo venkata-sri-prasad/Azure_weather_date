@@ -1,0 +1,12 @@
+{
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "temperature": 34,
+  "humidity": 72,
+  "pressure": 1009,
+  "wind_speed": 12,
+  "weather": "Cloudy",
+  "visibility": 10,
+  "timestamp": "2026-08-01T10:00:00Z"
+}

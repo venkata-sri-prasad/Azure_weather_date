@@ -1,0 +1,12 @@
+{
+  "city": "Bangalore",
+  "state": "Karnataka",
+  "country": "India",
+  "temperature": 27,
+  "humidity": 81,
+  "pressure": 1015,
+  "wind_speed": 7,
+  "weather": "Rain",
+  "visibility": 8,
+  "timestamp": "2026-08-01T10:00:00Z"
+}

@@ -1,0 +1,12 @@
+{
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "country": "India",
+  "temperature": 31,
+  "humidity": 65,
+  "pressure": 1012,
+  "wind_speed": 9,
+  "weather": "Sunny",
+  "visibility": 12,
+  "timestamp": "2026-08-01T10:00:00Z"
+}

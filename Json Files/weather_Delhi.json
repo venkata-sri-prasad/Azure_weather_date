@@ -1,0 +1,12 @@
+{
+  "city": "Delhi",
+  "state": "Delhi",
+  "country": "India",
+  "temperature": 38,
+  "humidity": 52,
+  "pressure": 1007,
+  "wind_speed": 15,
+  "weather": "Sunny",
+  "visibility": 15,
+  "timestamp": "2026-08-01T10:00:00Z"
+}
